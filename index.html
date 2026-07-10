@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FitLife Pro | Home</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header Start -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html">
+            <div class="logo">
+                FitLife <span>Pro</span>
+            </div>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="muscles.html">Muscle Groups</a></li>
+                <li><a href="workout.html">Workout Plans</a></li>
+                <li><a href="exercises.html">Exercises</a></li>
+                <li><a href="diet.html">Diet Plans</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <!-- Hamburger Menu Button -->
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Transform Your Body</h1>
+            <p>
+                Learn professional workout techniques,
+                muscle training guides,
+                nutrition plans,
+                and fitness strategies.  
+            </p>
+
+            <a href="workout.html" class="btn">
+                Start Training
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="image/Home.png" alt="Fitness">
+        </div>
+
+    </section>
+
+        <!-- BMI CALCULATOR SECTION -->
+
+    <section class="bmi-section">
+        <div class="bmi-container">
+
+        <div class="bmi-text">
+
+            <h2>Body Mass Index (BMI) Calculator</h2>
+
+            <p>
+                Calculate your Body Mass Index (BMI) to understand
+                whether your weight is within a healthy range.
+            </p>
+
+        </div>
+
+        <div class="bmi-card">
+
+            <input type="number"
+                id="height"
+                placeholder="Height (cm)">
+
+            <input type="number"
+                id="weight"
+                placeholder="Weight (kg)">
+
+            <button onclick="calculateBMI()">
+
+                Calculate BMI
+
+            </button>
+
+            <div id="result">
+
+                Your BMI Result
+
+            </div>
+
+        </div>
+
+    </div>
+
+    </section>
+
+    <!-- Features Section -->
+
+    <section class="features">
+        <h2><u>Why Choose FitLife Pro?</u></h2>
+        <div class="feature-container">
+            <a href="workout.html">
+            <div class="card">
+                <i class="fa-solid fa-dumbbell"></i>
+                <h3>Workout Plans</h3>
+                <p>
+                    Beginner to Advanced training programs.
+                </p>
+                <p><br>(__Click me__)</p>
+            </div>
+            </a>
+            
+            <a href="diet.html">
+            <div class="card">
+                <i class="fa-solid fa-utensils"></i>
+                <h3>Diet Plans</h3>
+                <p>
+                    Healthy meal plans for muscle gain and fat loss.
+                </p>
+                <p><br>(__Click me__)</p>
+            </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Muscle Groups Section -->
+
+    <section class="muscles-preview">
+
+        <h2><u>Every Muscle Group</u></h2>
+
+        <div class="feature-container">
+
+            <a href="muscles.html">
+            <div class="card">
+                <img src="image/muscles/chest.png" alt="Chest">
+                <h3>Chest</h3>
+            </div>
+            </a>
+
+            <a href="muscles.html">
+            <div class="card">
+                <img src="image/muscles/back.png" alt="Back">
+                <h3>Back</h3>
+            </div>
+            </a>
+
+            <a href="muscles.html">
+            <div class="card">
+                <img src="image/muscles/biceps.png" alt="Biceps">
+                <h3>Biceps</h3>
+            </div>
+            </a>
+
+            <a href="muscles.html">
+            <div class="card">
+                <img src="image/muscles/biceps.png" alt="Biceps">
+                <h3>Triceps</h3>
+            </div>
+            </a>
+
+            <a href="muscles.html">
+            <div class="card">
+                <img src="image/muscles/shoulder.png" alt="Shoulders">
+                <h3>Shoulders</h3>
+            </div>
+            </a>
+
+            <a href="muscles.html">
+            <div class="card">
+                <img src="image/muscles/core.png" alt="Core">
+                <h3>Core</h3>
+            </div>
+            </a>
+
+            <a href="muscles.html">
+            <div class="card">
+                <img src="image/muscles/legs.png" alt="Legs">
+                <h3>Legs</h3>
+            </div>
+            </a>
+
+            <a href="muscles.html">
+            <div class="card">
+                <img src="image/muscles/calves.PNG" alt="Calves">
+                <h3>Calves</h3>
+            </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>FitLife Pro</h3>
+        <p>
+            Your Complete Fitness Guide
+        </p>
+        <p>
+            © 2026 All Rights Reserved
+        </p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
